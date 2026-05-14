@@ -9,6 +9,15 @@ import { GENRES } from './data/movies'
 function App() {
   const [selectedGenre, setSelectedGenre] = useState('All')
 
+  function searchMovie(query: string) {
+    console.log(`Searching '${query}' text`)
+  }
+
+  function selectGenre(genre: string) {
+    setSelectedGenre(genre);
+    console.log(`Selected '${genre}' genre`);
+  }
+
   return (
     <div className="app">
       <div className="hero-area">
@@ -16,7 +25,7 @@ function App() {
 
         <section className="hero">
           <h1 className="hero__title">Find Your Movie</h1>
-          <SearchForm initialQuery="" onSearch={() => {}} />
+          <SearchForm initialQuery="" onSearch={searchMovie} />
         </section>
       </div>
 
@@ -25,7 +34,7 @@ function App() {
           <GenreList
             genres={GENRES}
             selectedGenre={selectedGenre}
-            onSelect={setSelectedGenre}
+            onSelect={selectGenre}
           />
           <SortControl />
         </div>
