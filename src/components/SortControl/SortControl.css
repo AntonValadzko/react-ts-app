@@ -1,0 +1,15 @@
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sort-control__value {
+  color: var(--text-strong);
+  cursor: pointer;
+}

@@ -1,0 +1,53 @@
+.search-form {
+  display: flex;
+  width: 100%;
+  gap: 16px;
+}
+
+.search-form__input {
+  border-radius: 4px;
+  flex: 1;
+  font-family: var(--sans);
+  font-size: 20px;
+  font-weight: 400;
+  padding: 0 20px;
+  height: 54px;
+  background: #292929;
+  border: none;
+  color: var(--text-strong);
+  outline: none;
+  min-width: 0;
+
+  &::placeholder {
+    color: var(--text-muted);
+  }
+
+  &:focus {
+    border: 2px solid var(--text-muted);
+  }
+}
+
+.search-form__btn {
+  font-family: var(--sans);
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  padding: 0 36px;
+  width: 233px;
+  border: none;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s;
+
+  &:hover {
+    background: var(--accent-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+  }
+}

@@ -1,13 +1,44 @@
-#center {
+.app {
+  width: 1200px;
+  max-width: 100%;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
+  margin: 40px;
+}
 
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
+.content {
+  background-color: var(--bg);
+  height: 100%;
+}
+
+.hero-area {                                                                                                                    
+  background: url('./assets/hero-bg.png') center / cover no-repeat;                                                        
+} 
+
+.hero {
+  padding: 12px 120px 120px;
+  border-bottom: 10px solid var(--root-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.hero__title {
+  font-size: 40px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-strong);
+  line-height: 1;
+}
+
+.filter-bar {
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--border);
 }
