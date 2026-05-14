@@ -42,3 +42,19 @@
     outline-offset: 2px;
   }
 }
+
+@media (max-width: 767px) {
+  .header {
+    margin: 16px 20px;
+  }
+
+  .header__logo {
+    font-size: 16px;
+  }
+
+  .header__add-btn {
+    font-size: 14px;
+    width: auto;
+    padding: 0 16px;
+  }
+}

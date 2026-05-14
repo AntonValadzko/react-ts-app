@@ -35,3 +35,20 @@
 .genre-list__btn--active {
   border-bottom-color: var(--accent);
 }
+
+@media (max-width: 767px) {
+  .genre-list {
+    gap: 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .genre-list__btn {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+}

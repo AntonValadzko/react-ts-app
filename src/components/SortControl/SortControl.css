@@ -13,3 +13,9 @@
   color: var(--text-strong);
   cursor: pointer;
 }
+
+@media (max-width: 767px) {
+  .sort-control {
+    font-size: 12px;
+  }
+}

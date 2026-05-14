@@ -42,3 +42,24 @@
   gap: 24px;
   border-bottom: 1px solid var(--border);
 }
+
+@media (max-width: 767px) {
+  .app {
+    margin: 0;
+  }
+
+  .hero {
+    padding: 16px 20px 60px;
+  }
+
+  .hero__title {
+    font-size: 26px;
+  }
+
+  .filter-bar {
+    height: auto;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
